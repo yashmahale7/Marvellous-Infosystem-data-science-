@@ -1,0 +1,18 @@
+def checkeven(No):
+    return (No % 2 == 0)
+
+def increment(No):
+    return No+1
+
+def main():
+    Data = [1,2,3,4,5,6]
+
+    print("Input Data :",Data)
+
+    FData = list(filter(checkeven,Data))
+    print("Data After filter:",FData)
+
+    MData = list(map(increment,FData))
+    print("Data After Map:",MData)
+if __name__=="__main__":
+    main()
